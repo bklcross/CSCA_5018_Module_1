@@ -1,5 +1,6 @@
 from random import random
-from typing import TypeAlias, Callable
+from typing import Callable
+from typing_extensions import TypeAlias
 
 from matchpredictor.matchresults.result import Fixture, Outcome, Scenario
 from matchpredictor.predictors.simulators.scoring_rates import ScoringRates

@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from typing import Dict, Optional, List
+from typing import Dict, Optional, List, Union
 
 from matchpredictor.predictors.predictor import Predictor, InProgressPredictor
 
@@ -7,7 +7,7 @@ from matchpredictor.predictors.predictor import Predictor, InProgressPredictor
 @dataclass(frozen=True)
 class Model(object):
     name: str
-    predictor: Predictor | InProgressPredictor
+    predictor: Union[Predictor, InProgressPredictor]
 
     def predicts_in_progress(self) -> bool:
         return isinstance(self.predictor, InProgressPredictor)

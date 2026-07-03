@@ -52,7 +52,11 @@ def load_results(
         except (KeyError, ValueError):
             return None
 
-    training_data = requests.get(csv_location).text
+    if csv_location.startswith("http"):
+        training_data = requests.get(csv_location).text
+    else:
+        with open(csv_location) as csv_file:
+            training_data = csv_file.read()
 
     rows = csv.DictReader(training_data.splitlines())
     results = filter(lambda r: type(r) is Result and result_filter(r), map(result_from_row, rows))

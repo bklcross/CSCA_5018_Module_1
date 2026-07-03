@@ -22,15 +22,20 @@ Here are a few tasks that are useful when running the backend app.
 Make sure they all run on your machine.
 
 1.  Run tests
+
     ```shell
     make backend/test
 
+    ```
+
 1.  Run model measurement tests
+
     ```shell
     make backend/measure
     ```
 
 1.  Run server
+
     ```shell
     make backend/run
     ```
@@ -46,6 +51,7 @@ Here are a few tasks that are useful when running the frontend app.
 Make sure they all run on your machine.
 
 1.  Run tests
+
     ```shell
     make frontend/test
     ```
@@ -61,6 +67,7 @@ If it's helpful, you may want to run integration tests during development.
 Do so with the tasks below.
 
 1.  Run tests
+
     ```shell
     make integration/test
     ```
